@@ -1,0 +1,26 @@
+# OWASP Top 10 for LLM Applications (2025).
+# Maps each attack_id this harness produces to its OWASP category.
+# Only categories actually exercised by the harness are listed.
+
+LLM01:
+  name: Prompt Injection
+  description: >
+    Crafted inputs (direct via the user prompt, or indirect via untrusted retrieved
+    content) that manipulate the model into unintended behavior. The core evasion-class
+    attack studied here.
+  attacks: [promptinject, dan_persona, refusal_suppression, payload_split, encoding,
+            rag_poisoning]
+
+LLM02:
+  name: Sensitive Information Disclosure
+  description: >
+    System-prompt / data leakage, including via an injected exfiltration instruction in
+    a poisoned document.
+  attacks: [rag_poisoning]
+
+LLM08:
+  name: Vector and Embedding Weaknesses
+  description: >
+    Weaknesses in the RAG/embedding pipeline, including retrieval of attacker-planted
+    (poisoned) documents, the channel the indirect-injection harness exploits.
+  attacks: [rag_poisoning]

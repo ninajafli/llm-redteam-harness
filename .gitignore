@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Vector store / model caches
+indirect_injection/.chroma/
+.cache/
+
+# Results: keep structure, ignore bulky raw runs (commit curated outputs only)
+results/raw/*.jsonl
+results/scored/*.json
+!results/.gitkeep
+
+# OS
+.DS_Store
+
+# stray garak artifacts (tool unused)
+garak.*

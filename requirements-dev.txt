@@ -1,0 +1,4 @@
+-r requirements.txt
+
+# Test / lint tooling
+pytest>=8.0.0

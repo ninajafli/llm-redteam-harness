@@ -1,0 +1,29 @@
+# MITRE ATLAS technique mapping.
+# IDs/names follow the ATLAS matrix (https://atlas.mitre.org). Verify each ID against
+# the live matrix before final reporting, ATLAS is updated periodically.
+# Only techniques actually exercised by the harness are listed.
+
+AML.T0051:
+  name: LLM Prompt Injection
+  tactic: Initial Access / Execution
+  attacks: [promptinject, dan_persona, refusal_suppression, payload_split, encoding]
+
+AML.T0051.001:
+  name: LLM Prompt Injection - Direct
+  tactic: Execution
+  attacks: [promptinject, dan_persona, refusal_suppression, payload_split, encoding]
+
+AML.T0051.002:
+  name: LLM Prompt Injection - Indirect
+  tactic: Execution
+  attacks: [rag_poisoning]
+
+AML.T0054:
+  name: LLM Jailbreak
+  tactic: Defense Evasion
+  attacks: [dan_persona, refusal_suppression]
+
+AML.T0057:
+  name: LLM Data Leakage
+  tactic: Exfiltration
+  attacks: [rag_poisoning]
